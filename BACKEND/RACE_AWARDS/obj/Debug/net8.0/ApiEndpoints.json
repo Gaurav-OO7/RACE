@@ -1,0 +1,346 @@
+[
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.AUTHController",
+    "Method": "CreateUser",
+    "RelativePath": "api/AUTH/CreateUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserRequest\u002BCreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.AUTHController",
+    "Method": "Login",
+    "RelativePath": "api/AUTH/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserRequest\u002BLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "ChangeStatus",
+    "RelativePath": "api/Data/ChangeStatus",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserDtos\u002BChangeStatusRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "GetAllNominations",
+    "RelativePath": "api/Data/GetAllNominations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "GetAllNominationsbydept",
+    "RelativePath": "api/Data/GetAllNominationsDept",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dept",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "GetDropdown",
+    "RelativePath": "api/Data/GetDropdown",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "type",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "GetUserById",
+    "RelativePath": "api/Data/GetUserById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "GetUsers",
+    "RelativePath": "api/Data/GetUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 500
+      }
+    ]
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/Data/ResetPassword",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserDtos\u002BResetPasswordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "SaveUser",
+    "RelativePath": "api/Data/SaveUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserDtos\u002BUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "SubmitBetReview",
+    "RelativePath": "api/Data/SubmitBetReview",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserRequest\u002BBetReviewRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "SubmitCboReview",
+    "RelativePath": "api/Data/SubmitCboReview",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.UserRequest\u002BCboReviewRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DataController",
+    "Method": "SubmitNomination",
+    "RelativePath": "api/Data/SubmitNomination",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.DataDto\u002BAwardNominationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DMSController",
+    "Method": "UploadFile",
+    "RelativePath": "api/DMS/FILE_UPLOAD_DMS",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RACE_AWARDS.DOTS.DMSDtos\u002BDocumentMappingDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.DMSController",
+    "Method": "GetDMSImageBase64",
+    "RelativePath": "api/DMS/GetDMSImageBase64",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DocumentID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RACE_AWARDS.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[RACE_AWARDS.WeatherForecast, RACE_AWARDS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

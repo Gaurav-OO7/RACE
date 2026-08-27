@@ -1,0 +1,6 @@
+@RACE_AWARDS_HostAddress = http://localhost:5084
+
+GET {{RACE_AWARDS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
